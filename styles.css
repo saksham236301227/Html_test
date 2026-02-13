@@ -1,0 +1,114 @@
+/* Wedding Event Manager - Shared Styles */
+:root {
+  --rose: #f8d7da;
+  --blush: #fde2e4;
+  --lavender: #e2d4f0;
+  --mint: #d9f3e9;
+  --cream: #fffaf5;
+  --text: #5f4b4b;
+  --accent: #b07aa1;
+}
+
+body {
+  font-family: 'Poppins', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(180deg, var(--cream), #fff);
+  color: var(--text);
+}
+
+.navbar {
+  background: rgba(255, 255, 255, 0.95);
+  border-bottom: 1px solid #f0e7e7;
+}
+
+.navbar-brand {
+  color: var(--accent) !important;
+  font-weight: 700;
+}
+
+.nav-link {
+  color: #6e5858 !important;
+  font-weight: 500;
+}
+
+.nav-link:hover,
+.nav-link.active {
+  color: var(--accent) !important;
+}
+
+.hero-section {
+  background: linear-gradient(120deg, var(--blush), var(--lavender));
+  padding: 6rem 0;
+  border-radius: 1.25rem;
+}
+
+.section-title {
+  color: #7a5a72;
+  font-weight: 700;
+}
+
+.card-soft {
+  border: none;
+  border-radius: 1rem;
+  box-shadow: 0 8px 24px rgba(176, 122, 161, 0.12);
+  background: #fff;
+}
+
+.btn-primary,
+.btn-outline-primary:hover {
+  background-color: var(--accent);
+  border-color: var(--accent);
+}
+
+.btn-outline-primary {
+  color: var(--accent);
+  border-color: var(--accent);
+}
+
+.badge-soft {
+  background: var(--mint);
+  color: #3d6b5b;
+}
+
+.table thead {
+  background-color: var(--blush);
+}
+
+footer {
+  background: #fff;
+  border-top: 1px solid #f0e7e7;
+}
+
+.footer-link {
+  color: #7a5a72;
+  text-decoration: none;
+}
+
+.footer-link:hover {
+  text-decoration: underline;
+}
+
+.form-control:focus,
+.form-select:focus {
+  border-color: var(--accent);
+  box-shadow: 0 0 0 0.2rem rgba(176, 122, 161, 0.15);
+}
+
+.page-header {
+  background: linear-gradient(120deg, #fff, var(--blush));
+  border-radius: 1rem;
+}
+
+.rating {
+  color: #f3b138;
+}
+
+.testimonial-quote {
+  font-style: italic;
+  color: #6f5a5a;
+}
+
+@media (max-width: 768px) {
+  .hero-section {
+    padding: 4rem 1.25rem;
+  }
+}
